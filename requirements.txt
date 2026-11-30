@@ -1,0 +1,7 @@
+# Install from the project root with: python -m pip install -r requirements.txt
+# ui\ contains the application UI and icons; build_exe.bat bundles the complete folder as executable runtime data.
+# .vscode\ contains VS Code run/build settings; keep it in the source project (it is not a pip dependency or bundled runtime data).
+pywebview>=5.0
+pyinstaller>=6.0
+rembg[cpu]>=2.0.88
+Pillow>=10.0
